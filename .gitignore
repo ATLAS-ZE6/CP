@@ -1,0 +1,11 @@
+# Compiled executables
+main
+*.out
+*.exe
+
+# Debug files
+*.o
+*.gch
+
+# Temporary files
+*.tmp
